@@ -16,11 +16,8 @@ export default function SegmentsPage() {
     <>
       <PageHero
         eyebrow="Signature segments"
-        title={
-          <>
-            Ten ways in to <em className="text-gold-light">one conversation.</em>
-          </>
-        }
+        title="Ten ways in to"
+        accent="one conversation."
         intro="Recurring formats that give every guest, and every listener, a way to tell the part of the story that usually goes unsaid."
       />
 
@@ -32,14 +29,17 @@ export default function SegmentsPage() {
               return (
                 <Reveal as="li" key={s.title} delay={(i % 4) * 50}>
                   <div
-                    className={`group grid items-baseline gap-4 border-b border-line py-8 md:grid-cols-12 md:gap-8 md:py-10 ${
+                    className={`group relative isolate grid items-baseline gap-4 overflow-hidden border-b border-line py-8 md:grid-cols-12 md:gap-8 md:py-10 ${
                       featured ? "-mx-5 rounded-2xl border-transparent bg-ink px-5 text-paper md:-mx-8 md:px-8" : ""
                     }`}
                   >
+                    {!featured && (
+                      <span className="absolute inset-0 -z-10 origin-left scale-x-0 bg-gold-pale/50 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-x-100" />
+                    )}
                     <span className={`font-mono text-sm md:col-span-1 ${featured ? "text-gold-light" : "text-gold"}`}>
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <h2 className="font-display text-3xl font-light transition-transform group-hover:translate-x-1 md:col-span-5 md:text-5xl">
+                    <h2 className="font-display text-3xl font-light transition-transform duration-500 group-hover:translate-x-3 md:col-span-5 md:text-5xl">
                       {s.title}
                     </h2>
                     <p className={`text-lg md:col-span-5 ${featured ? "text-paper/75" : "text-ink/70"}`}>

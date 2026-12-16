@@ -49,7 +49,7 @@ export function EpisodeList() {
           const inner = (
             <>
               <div className="flex items-start justify-between gap-6">
-                <span className="font-display text-5xl font-light text-gold">{String(ep.n).padStart(2, "0")}</span>
+                <span className="font-display text-5xl font-light text-gold transition-transform duration-500 group-hover:-translate-y-1">{String(ep.n).padStart(2, "0")}</span>
                 <span
                   className={`rounded-full px-3 py-1 text-[0.7rem] font-semibold tracking-wider uppercase ${
                     ep.url ? "bg-gold text-white" : "bg-mist text-ink/50"
@@ -70,7 +70,7 @@ export function EpisodeList() {
             </>
           );
           const cls =
-            "block h-full rounded-3xl border border-line bg-white p-8 transition-all hover:-translate-y-0.5 hover:border-gold/60 hover:shadow-xl hover:shadow-ink/5";
+            "spotlight group block h-full rounded-3xl border border-line bg-white p-8 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1 hover:border-gold/50 hover:shadow-2xl hover:shadow-ink/10 animate-page-in";
           return (
             <li key={ep.n}>
               {ep.url ? (

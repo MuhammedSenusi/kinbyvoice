@@ -16,11 +16,8 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="Contact"
-        title={
-          <>
-            Let’s <em className="text-gold-light">talk.</em>
-          </>
-        }
+        title="Let’s"
+        accent="talk."
         intro="Partnerships, press, speaking, topic ideas, or just to say an episode helped. We’d love to hear from you."
       />
 
@@ -49,7 +46,7 @@ export default function ContactPage() {
             </div>
           </Reveal>
 
-          <Reveal className="rounded-3xl border border-line bg-white p-7 md:p-10 lg:col-span-7 lg:col-start-6">
+          <Reveal className="rounded-3xl border border-line bg-white p-7 shadow-xl shadow-ink/5 md:p-10 lg:col-span-7 lg:col-start-6">
             <Form subject="Contact" submitLabel="Send message">
               <div className="grid gap-5 sm:grid-cols-2">
                 <Field label="Name" name="name" required />

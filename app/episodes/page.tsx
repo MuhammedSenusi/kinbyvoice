@@ -16,11 +16,8 @@ export default function EpisodesPage() {
     <>
       <PageHero
         eyebrow={`Season ${season.number}`}
-        title={
-          <>
-            The Cost of <em className="text-gold-light">Becoming.</em>
-          </>
-        }
+        title="The Cost of"
+        accent="Becoming."
         intro={`${episodes.length} episodes on what it really takes: the money, the pressure, the sacrifices and the lessons. Every episode leaves you with a new perspective, a practical lesson and a next step.`}
       >
         <div className="mt-10">

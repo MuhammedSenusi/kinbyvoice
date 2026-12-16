@@ -16,11 +16,8 @@ export default function GuestPage() {
     <>
       <PageHero
         eyebrow="Be a guest"
-        title={
-          <>
-            You don’t need to have made it. <em className="text-gold-light">You need a story worth passing on.</em>
-          </>
-        }
+        title="You don’t need to have made it."
+        accent="You need a story worth passing on."
         intro="We don’t limit guests to millionaires, CEOs or celebrities. Ordinary people with extraordinary experiences often make the most meaningful conversations."
       />
 
@@ -37,7 +34,7 @@ export default function GuestPage() {
           <Reveal className="lg:col-span-6 lg:col-start-7">
             <ul className="flex flex-wrap gap-3">
               {guestTypes.map((g) => (
-                <li key={g} className="rounded-full border border-line bg-white px-5 py-3 text-ink/80">
+                <li key={g} className="cursor-default rounded-full border border-line bg-white px-5 py-3 text-ink/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-gold hover:text-gold">
                   {g}
                 </li>
               ))}
@@ -56,7 +53,7 @@ export default function GuestPage() {
           />
           <div className="mt-16 grid gap-4 sm:grid-cols-2">
             {interviewQuestions.map((q, i) => (
-              <Reveal key={q} delay={(i % 2) * 80} className="flex gap-5 rounded-2xl bg-paper p-6 md:p-8">
+              <Reveal key={q} delay={(i % 2) * 80} className="spotlight group flex gap-5 rounded-2xl bg-paper p-6 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/5 md:p-8">
                 <span className="font-mono text-sm text-gold">{String(i + 1).padStart(2, "0")}</span>
                 <p className="font-display text-xl leading-snug md:text-2xl">{q}</p>
               </Reveal>
@@ -91,7 +88,7 @@ export default function GuestPage() {
             </Reveal>
           </div>
 
-          <Reveal className="rounded-3xl border border-line bg-white p-7 md:p-10 lg:col-span-7">
+          <Reveal className="rounded-3xl border border-line bg-white p-7 shadow-xl shadow-ink/5 md:p-10 lg:col-span-7">
             <Form
               subject="Guest application"
               submitLabel="Submit application"

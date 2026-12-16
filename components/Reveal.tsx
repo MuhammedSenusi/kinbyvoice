@@ -12,11 +12,14 @@ export function Reveal({
   className = "",
   delay = 0,
   as: Tag = "div",
+  group = false,
 }: {
   children: ReactNode;
   className?: string;
   delay?: number;
   as?: ElementType;
+  /** When true the wrapper itself doesn't fade; only animated children (.rv, .split, .grow) do. */
+  group?: boolean;
 }) {
   const ref = useRef<HTMLElement>(null);
 
@@ -49,7 +52,7 @@ export function Reveal({
   }, []);
 
   return (
-    <Tag ref={ref} className={`reveal ${className}`} style={delay ? { transitionDelay: `${delay}ms` } : undefined}>
+    <Tag ref={ref} className={`${group ? "reveal-group" : "reveal"} ${className}`} style={delay ? { transitionDelay: `${delay}ms` } : undefined}>
       {children}
     </Tag>
   );

@@ -21,11 +21,8 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About Kin by Voice"
-        title={
-          <>
-            We haven’t figured life out. <em className="text-gold-light">That’s the point.</em>
-          </>
-        }
+        title="We haven’t figured life out."
+        accent="That’s the point."
         intro="We are two people navigating the realities of employment, financial struggle, entrepreneurship and the pursuit of a better future. We started Kin by Voice because no one should have to figure it out alone."
       />
 
@@ -35,8 +32,9 @@ export default function AboutPage() {
           <SectionHeading eyebrow="The name" title="Different backgrounds. Through our voices, we become kin." />
           <div className="mt-16 grid gap-6 md:grid-cols-3">
             {nameParts.map((p, i) => (
-              <Reveal key={p.word} delay={i * 100} className="border-t-2 border-gold pt-8">
-                <p className="font-display text-6xl font-light md:text-7xl">{p.word}</p>
+              <Reveal key={p.word} delay={i * 140} className="group relative pt-8">
+                <span className="rule absolute top-0 left-0 h-0.5 w-full bg-gold" />
+                <p className="font-display text-6xl font-light transition-colors duration-500 group-hover:text-gold md:text-7xl">{p.word}</p>
                 <p className="mt-5 text-lg leading-relaxed text-ink/70">{p.meaning}</p>
               </Reveal>
             ))}
@@ -90,7 +88,7 @@ export default function AboutPage() {
               body: "To educate, connect and empower individuals through authentic conversations around financial literacy, employment, entrepreneurship and personal development, while making practical knowledge and experienced mentorship accessible to everyday people.",
             },
           ].map((b, i) => (
-            <Reveal key={b.label} delay={i * 120} className="rounded-3xl border border-paper/10 bg-paper/5 p-8 md:p-12">
+            <Reveal key={b.label} delay={i * 120} className="spotlight rounded-3xl border border-paper/10 bg-paper/5 p-8 md:p-12">
               <p className="eyebrow">{b.label}</p>
               <p className="mt-6 font-display text-2xl leading-snug font-light md:text-[1.75rem]">{b.body}</p>
             </Reveal>
@@ -122,7 +120,7 @@ export default function AboutPage() {
           <SectionHeading eyebrow="Core values" title="What we hold ourselves to." />
           <div className="mt-16 grid gap-6 md:grid-cols-2">
             {values.map((v, i) => (
-              <Reveal key={v.title} delay={(i % 2) * 100} className="flex gap-6 rounded-3xl bg-paper p-8 md:p-10">
+              <Reveal key={v.title} delay={(i % 2) * 100} className="spotlight group flex gap-6 rounded-3xl bg-paper p-8 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/5 md:p-10">
                 <span className="font-display text-4xl font-light text-gold">{String(i + 1).padStart(2, "0")}</span>
                 <div>
                   <h3 className="font-display text-2xl">{v.title}</h3>

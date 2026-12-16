@@ -16,11 +16,8 @@ export default function CommunityPage() {
     <>
       <PageHero
         eyebrow="The kin"
-        title={
-          <>
-            More than a conversation. <em className="text-gold-light">A community.</em>
-          </>
-        }
+        title="More than a conversation."
+        accent="A community."
         intro="The podcast is where it starts. Over time, we want Kin by Voice to become a place to learn, connect, find mentors and open doors for the next generation."
       />
 
@@ -46,7 +43,7 @@ export default function CommunityPage() {
                     {r.n}
                   </span>
                   <div
-                    className={`flex-1 rounded-3xl p-6 md:p-8 ${now ? "bg-ink text-paper" : "border border-line bg-white"}`}
+                    className={`spotlight flex-1 rounded-3xl p-6 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-ink/5 md:p-8 ${now ? "bg-ink text-paper" : "border border-line bg-white"}`}
                   >
                     <div className="flex flex-wrap items-center gap-3">
                       <h2 className="font-display text-2xl md:text-3xl">{r.title}</h2>
@@ -85,7 +82,7 @@ export default function CommunityPage() {
             title="Be part of it from the start."
             intro="Get new episodes, early access to community events and first word when Kin Academy and Kin Connect open. No spam, and you can leave whenever you like."
           />
-          <Reveal className="rounded-3xl border border-paper/10 bg-paper/5 p-7 md:p-10">
+          <Reveal className="rounded-3xl border border-paper/10 bg-paper/5 p-7 backdrop-blur md:p-10">
             <Form
               subject="Community sign-up"
               submitLabel="Join the community"

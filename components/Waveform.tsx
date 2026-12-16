@@ -16,7 +16,11 @@ export function Waveform({
           <span
             key={i}
             className={`w-[3px] shrink-0 origin-center animate-wave rounded-full md:w-1 ${color}`}
-            style={{ height: `${h}%`, animationDelay: `${(i % 9) * 0.11}s` }}
+            style={{
+              height: `${h}%`,
+              animationDelay: `${((i * 37) % 13) * -0.13}s`,
+              animationDuration: `${1.1 + ((i * 53) % 7) * 0.12}s`,
+            }}
           />
         );
       })}

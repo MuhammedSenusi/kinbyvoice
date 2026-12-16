@@ -2,6 +2,7 @@ import Link from "next/link";
 import { nav, site } from "@/lib/site";
 import { Wordmark } from "./Wordmark";
 import { ListenLinks } from "./ListenLinks";
+import { Reveal } from "./Reveal";
 
 const socialLabels: Record<keyof typeof site.socials, string> = {
   instagram: "Instagram",
@@ -33,7 +34,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm">
               {[{ href: "/", label: "Home" }, ...nav, { href: "/contact", label: "Contact" }].map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href} className="text-paper/70 transition-colors hover:text-gold-light">
+                  <Link href={item.href} className="link-underline text-paper/70 hover:text-gold-light">
                     {item.label}
                   </Link>
                 </li>
@@ -70,7 +71,16 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-20 flex flex-col gap-3 border-t border-paper/10 pt-8 text-xs text-paper/45 md:flex-row md:justify-between">
+        <Reveal className="mt-20 select-none" >
+          <p
+            aria-hidden="true"
+            className="font-display text-[15.5vw] leading-[0.85] font-light tracking-tight text-paper/[0.06] xl:text-[12.5rem]"
+          >
+            Kin <em className="text-gold/25">by</em> Voice
+          </p>
+        </Reveal>
+
+        <div className="mt-10 flex flex-col gap-3 border-t border-paper/10 pt-8 text-xs text-paper/45 md:flex-row md:justify-between">
           <p>© {new Date().getFullYear()} Kin by Voice. All rights reserved.</p>
           <p>
             Conversations on Kin by Voice are for education, not financial advice. Speak to a qualified professional

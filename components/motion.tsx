@@ -34,9 +34,9 @@ export function SplitText({
   );
 }
 
-/** Circular rotating text badge with the brand mark in the middle. */
+/** Circular rotating text badge. */
 export function SpinBadge({ className = "h-32 w-32" }: { className?: string }) {
-  const text = "KNOWLEDGE IS OUR INHERITANCE · KIN BY VOICE · ";
+  const text = "KNOWLEDGE IS OUR INHERITANCE · KINBYVOICE · ";
   return (
     <div className={`relative ${className}`} aria-hidden="true">
       <svg viewBox="0 0 120 120" className="absolute inset-0 h-full w-full animate-spin-slow">
@@ -47,13 +47,7 @@ export function SpinBadge({ className = "h-32 w-32" }: { className?: string }) {
           <textPath href="#badge-circle">{text}</textPath>
         </text>
       </svg>
-      <svg viewBox="0 0 40 40" className="absolute inset-[30%]">
-        <circle cx="20" cy="20" r="20" fill="#b07b3b" />
-        <rect x="11" y="11" width="3.2" height="18" rx="1.6" fill="#142a31" />
-        <rect x="17.4" y="15" width="3.2" height="10" rx="1.6" fill="#142a31" />
-        <rect x="23.8" y="9" width="3.2" height="22" rx="1.6" fill="#142a31" />
-        <rect x="30.2" y="16.5" width="2.2" height="7" rx="1.1" fill="#142a31" opacity="0.55" />
-      </svg>
+      <span className="absolute top-1/2 left-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gold" />
     </div>
   );
 }

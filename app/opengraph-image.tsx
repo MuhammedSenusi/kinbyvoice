@@ -22,11 +22,8 @@ export default function OpengraphImage() {
           fontFamily: "Georgia, serif",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-          <div style={{ width: 52, height: 52, borderRadius: 26, background: "#b07b3b" }} />
-          <div style={{ fontSize: 26, letterSpacing: 6, fontFamily: "sans-serif", fontWeight: 700 }}>
-            KIN BY VOICE
-          </div>
+        <div style={{ display: "flex", fontSize: 36, fontFamily: "sans-serif", fontWeight: 700, letterSpacing: -1 }}>
+          kinbyvoice
         </div>
 
         <div style={{ display: "flex", flexDirection: "column" }}>

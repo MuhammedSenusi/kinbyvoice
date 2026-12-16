@@ -74,9 +74,9 @@ export function Footer() {
         <Reveal className="mt-20 select-none" >
           <p
             aria-hidden="true"
-            className="font-display text-[15.5vw] leading-[0.85] font-light tracking-tight text-paper/[0.06] xl:text-[12.5rem]"
+            className="text-[17vw] leading-[0.85] font-bold tracking-tighter lowercase text-paper/[0.06] xl:text-[14rem]"
           >
-            Kin <em className="text-gold/25">by</em> Voice
+            kinbyvoice
           </p>
         </Reveal>
 
